@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TemuLevelList</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: white;
+            color: #222;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #eeeeee;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #333;
+            text-decoration: none;
+        }
+
+        main {
+            max-width: 1050px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            font-size: 32px;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-top: 25px;
+        }
+
+        button {
+            padding: 12px 20px;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #eee;
+        }
+
+        .empty {
+            margin-top: 20px;
+            min-height: 250px;
+            border: 1px solid #eee;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #eee;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">TemuLevelList</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Demonlist</a>
+        <a href="#">Stats</a>
+    </nav>
+</header>
+
+<main>
+    <h1>Demonlist</h1>
+
+    <input type="text" placeholder="Search levels...">
+
+    <div class="tabs">
+        <button>Main List</button>
+        <button>Extended List</button>
+        <button>Legacy List</button>
+    </div>
+
+    <div class="empty"></div>
+</main>
+
+<footer>
+    TemuLevelList © 2026
+</footer>
+
+</body>
+</html>
